@@ -1,0 +1,8 @@
+- - - Requirements - - -
+To make sure the project work as intended, you must:
+1. Download the datasets from the data_processing folder,
+2. install pandas,
+	!pip install pandas
+3. import sqlite3
+
+Requirements may be updated with later versions of the project.
